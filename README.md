@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:3a3a3a&height=180&section=header&text=Nostraxiten&fontSize=54&fontColor=f5f5f5&desc=Cybersecurity%20%7C%20Offensive%20%26%20Defensive&descAlignY=72&descSize=16&fontAlignY=38&animation=fadeIn" alt="Nostraxiten"/>
-</p>
 
 <h1 align="center">Nostraxiten</h1>
 
