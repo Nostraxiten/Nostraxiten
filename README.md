@@ -2,8 +2,7 @@
 <h1 align="center">Nostraxiten</h1>
 
 <p align="center">
-  I work in cybersecurity, both offensive and defensive.
-I like to test my limits, not just the digital ones.
+  Cybersecurity is my desired and chosen path, so I will practice to excel in this vast field.
 </p>
 
 ---
