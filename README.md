@@ -10,15 +10,12 @@ I like to test my limits, not just the digital ones.
 
 ## About
 
-Cybersecurity student. I build my own tooling, test it in local labs against
-synthetic ground truth, and fix what the evidence shows. Quality over quantity:
-a small set of projects, maintained with intent.
+Student of offensive and defensive cybersecurity. I have a knack for creating tools that provide significant support for my research. High school student and self-taught in my free time. I have some interesting skills in the subject. 
 
-- Offensive security: web pentesting, network scanning, exploit research in
-  controlled environments
-- Defensive security: network forensics, PCAP analysis, detection
+- Offensive security: Web penetration testing, network analysis and attacks, scanning and pre-attack preparation in secure environments.
+
+- Defensive security: network forensics, PCAP analysis, detection.
 - Cloud security on AWS
-- Authorized targets only
 
 ---
 
@@ -26,13 +23,10 @@ a small set of projects, maintained with intent.
 
 **The human translation of a complex network language.**
 
-Wireshark shows you everything. That is exactly the problem: everything is
-noise. Thousands of packets, and somewhere inside them, the one detail that
-matters: a credential sent in cleartext, a strange DNS query, a file moving
-where it should not, a machine talking to something it has no business
-talking to.
+Wireshark, one of the most important, if not the most important, cybersecurity tools. It allows us to see network traffic live, in real time, without any artificial manipulation. 
+But the network can create false positives that Wireshark won't explain. It gives them to you without explanation; that's why it exists:
 
-LookTheShark sits on top of that noise and translates it. You give it a
+LookTheShark. sits on top of that noise and translates it. You give it a
 capture, and instead of a wall of packets you get the story: who talked to
 whom, what was exposed, what looks wrong, and the raw evidence behind every
 finding, without the extra noise. The more traffic there is, the deeper it
@@ -68,10 +62,10 @@ of claims.
 
 ## Method
 
-- Local labs and synthetic data before claims
-- Ground-truth matrices: what a tool detects, what it misses, what it invents
-- Regression tests after every fix
-- Evidence levels stated honestly: demonstrated, confirmed in code, hypothesis
+- I test the tools with publicly available artifacts, using artificial intelligence to write code in certain complex areas and to test options, settings, etc. 
+- Ground-truth matrices: what a tool detects, what it misses, what it invents.
+- Regression tests after every fix.
+- Evidence levels stated honestly: demonstrated, confirmed in code, hypothesis.
 
 ---
 
